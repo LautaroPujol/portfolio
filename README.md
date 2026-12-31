@@ -1,52 +1,49 @@
-# 🚀 Portfolio Personal
+# Lautaro Pujol · Desarrollador Full Stack
 
-Portfolio profesional de Frontend Developer con diseño moderno y animaciones.
+[Ver portfolio](https://lautaropujol.com.ar/) · [Proyectos](https://lautaropujol.com.ar/#projects) · [Contacto](https://lautaropujol.com.ar/#contact)
 
-## 🌐 Ver en vivo
+Soy desarrollador Full Stack de Corrientes, Argentina. En mi portfolio muestro cómo trabajo desde la interfaz hasta la API y la base de datos.
 
-👉 **[lautaropujol.netlify.app](https://lautaropujol.netlify.app)**
+## Proyecto destacado · Estudio Jurídico
 
-## ✨ Características
+Desarrollé una aplicación con React, Node.js y PostgreSQL para que el equipo de un estudio jurídico pueda seguir expedientes, consultar vencimientos y registrar pagos parciales. En el caso de estudio explico cómo se conserva el historial de cambios y cómo evité que dos pagos simultáneos superen el saldo pendiente.
 
-- ✅ Diseño moderno con gradientes y animaciones
-- ✅ 100% Responsive (móvil, tablet, desktop)
-- ✅ Animaciones suaves al scroll
-- ✅ Single-page application
-- ✅ Sin dependencias, HTML puro
+[Leer el caso de estudio](https://lautaropujol.com.ar/estudio-juridico) · [Ver código y probar la demo local](https://github.com/LautaroPujol/estudio-juridico-portfolio#demo-local)
 
-## 🛠️ Tecnologías
+## Otros proyectos
 
-- HTML5
-- CSS3 (Grid, Flexbox, Animations)
-- JavaScript (Vanilla)
-- Google Fonts (Sora, DM Sans)
+| Proyecto | Qué permite hacer | Código |
+| --- | --- | --- |
+| [ShipNow API](https://shipnow-api.onrender.com/api/docs) | Gestionar pedidos y entregas mediante una API documentada con Swagger. | [Repositorio](https://github.com/LautaroPujol/shipnow-api) |
+| [GranPastini](https://granpastini-27f3f.web.app/) | Comprar comida y administrar el catálogo de un restaurante. | [Repositorio](https://github.com/LautaroPujol/GranPastini) |
+| [Presupuestos tortas](https://presupuestadortortas.netlify.app/) | Calcular costos de ingredientes, prorratear gastos fijos y estimar márgenes de ganancia. | [Repositorio](https://github.com/LautaroPujol/Pasteleriapresupuesto) |
+| [AgostinaPasteleria](https://agostinapasteleria.netlify.app/) | Comprar productos de pastelería y actualizar el stock en tiempo real. | [Repositorio](https://github.com/LautaroPujol/AgostinaPasteleria) |
 
-## 🎨 Diseño
+## Cómo está hecho el portfolio
 
-- Paleta de colores: Azul, Violeta, Rosa
-- Tipografías: Sora (headings), DM Sans (body)
-- Animaciones: CSS Keyframes
-- Layout: CSS Grid & Flexbox
+El sitio es estático. Usa HTML, CSS Grid, Flexbox y gráficos SVG. La portada combina una presentación centrada con una franja de tecnologías y una selección de proyectos. El diseño se adapta a celulares y escritorio, con azul marino, amarillo y blanco como colores principales.
 
-## 📦 Estructura
+- [index.html](index.html) contiene la presentación, los proyectos, el perfil y el contacto.
+- [estudio-juridico.html](estudio-juridico.html) desarrolla el caso de estudio.
+- [styles.css](styles.css) define los estilos compartidos y las reglas para distintos tamaños de pantalla.
+- [inicio.png](inicio.png) muestra la aplicación jurídica con datos ficticios.
+- [favicon.svg](favicon.svg) es el ícono del sitio.
+
+## Vista local y publicación
+
+Cloná el repositorio y abrí `index.html` en tu navegador. No hace falta instalar dependencias ni compilar el sitio.
+
+```sh
+git clone https://github.com/LautaroPujol/portfolio.git
+cd portfolio
 ```
-portfolio/
-├── index.html     # Portfolio completo (HTML + CSS + JS)
-└── README.md      # Este archivo
-```
 
-## 🚀 Deploy
+La versión actual se publicó manualmente en Netlify. Para actualizarla, reuní los cinco archivos del sitio en una carpeta con `index.html` en la raíz y subila al proyecto existente en Netlify.
 
-Desplegado en Netlify con deploy continuo.
+## Contacto
 
-## 👨‍💻 Autor
+[LinkedIn](https://www.linkedin.com/in/lautaro-pujol/) · [GitHub](https://github.com/LautaroPujol) · [lautaropujoll99@gmail.com](mailto:lautaropujoll99@gmail.com)
 
-**Lautaro Pujol**
-- Portfolio: [lautaropujol.netlify.app](https://lautaropujol.netlify.app)
-- GitHub: [@LautaroPujol](https://github.com/LautaroPujol)
-- LinkedIn: [lautaropujol](https://linkedin.com/in/lautaropujol)
-- Email: lautipujol99@gmail.com
+## Licencia
 
-## 📄 Licencia
-
-MIT - Libre para usar como inspiración
+MIT
